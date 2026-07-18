@@ -16,7 +16,7 @@ Smart Resource Connect advocates for an open standard for describing surplus res
   "availableUntil": "string",
   "provider": "string",
   "status": "string",
-  "postedAt": "string"
+  "posted_at": "string"
 }
 ```
 
@@ -34,7 +34,7 @@ Smart Resource Connect advocates for an open standard for describing surplus res
   "neededBy": "string",
   "requester": "string",
   "status": "string",
-  "postedAt": "string"
+  "posted_at": "string"
 }
 ```
 
@@ -57,4 +57,4 @@ Smart Resource Connect advocates for an open standard for describing surplus res
 ## Indexing Strategies
 
 - **Category and Location**: For faster matching/filtering.
-- **Status**: Quickly exclude closed or fulfilled entries. 
+- **Status**: Quickly exclude closed or fulfilled entries.

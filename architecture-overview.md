@@ -14,5 +14,9 @@ Smart Resource Connect utilizes a modern, cloud-based architecture designed for 
 
 ## Matching Algorithm Implementation
 
-- **Option A**: SQL function in Supabase for filtering, scoring, and ordering.
-- **Option B**: Serverless function (Node/TypeScript) to compute scores and return top matches. 
+Matching is implemented by the `/api/match` endpoint. It accepts either a
+`surplusId` or `demandId`, evaluates compatible listings using the weighted
+scoring contract in [API Specifications](api-specifications.md#matching-endpoint),
+and returns matches in descending score order. The [Open Standard
+Documentation](open-standard.md) is the source of truth for the listing
+fields used by the matcher.
